@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cíntia · Análise de Perfil + Plano de 30 dias · Agência Ângelo</title>
+<meta name="description" content="Diagnóstico do perfil no Instagram e plano de ação de 30 dias para construção de marca pessoal — Agência Ângelo." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#2C2230;
+    --plum:#463252;
+    --paper:#F3EDE3;
+    --paper-2:#EAE0D1;
+    --card:#FBF7F0;
+    --amber:#C6883A;
+    --amber-soft:#E9CE96;
+    --sage:#5E7257;
+    --sage-soft:#B4C0AB;
+    --muted:#6E6274;
+    --line:rgba(44,34,48,.14);
+    --line-strong:rgba(44,34,48,.28);
+    --shadow:0 1px 0 rgba(44,34,48,.06), 0 18px 40px -28px rgba(44,34,48,.5);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Hanken Grotesk",system-ui,sans-serif;
+    font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  ::selection{background:var(--amber-soft);color:var(--ink)}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em;margin:0}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .eyebrow{
+    font-family:"Space Mono",monospace;font-size:12.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--amber);font-weight:700;
+  }
+  .eyebrow.sage{color:var(--sage)}
+  .muted{color:var(--muted)}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(243,237,227,.86);backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .row{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;letter-spacing:.02em}
+  .brand .mark{
+    width:26px;height:26px;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%, var(--amber-soft), var(--amber) 55%, var(--plum));
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);
+  }
+  .navlinks{display:flex;gap:26px;font-size:13.5px;font-weight:600}
+  .navlinks a{text-decoration:none;color:var(--muted);transition:color .2s}
+  .navlinks a:hover{color:var(--ink)}
+  @media(max-width:780px){.navlinks{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:82px 0 64px;position:relative;overflow:hidden}
+  .hero .kicker{margin-bottom:26px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .chip{
+    font-family:"Space Mono",monospace;font-size:11.5px;letter-spacing:.08em;
+    text-transform:uppercase;padding:5px 11px;border-radius:100px;
+    border:1px solid var(--line-strong);color:var(--muted);
+  }
+  .hero h1{font-size:clamp(38px,6.4vw,72px);max-width:15ch}
+  .hero h1 em{font-style:italic;color:var(--plum)}
+  .hero .lead{margin-top:26px;font-size:clamp(17px,2.1vw,20px);max-width:56ch;color:var(--muted)}
+  .hero .lead b{color:var(--ink);font-weight:600}
+  .hero .meta{
+    margin-top:38px;display:flex;gap:28px;flex-wrap:wrap;align-items:center;
+    padding-top:24px;border-top:1px solid var(--line);
+  }
+  .hero .meta .item .k{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);font-weight:700}
+  .hero .meta .item .v{font-weight:600;font-size:15px}
+  .halo{
+    position:absolute;right:-140px;top:-60px;width:460px;height:460px;border-radius:50%;
+    background:radial-gradient(circle at 40% 40%, rgba(233,206,150,.55), rgba(198,136,58,.12) 55%, transparent 72%);
+    filter:blur(6px);pointer-events:none;z-index:-1;
+  }
+
+  /* ---------- section frame ---------- */
+  section{padding:74px 0;border-top:1px solid var(--line)}
+  .sec-head{max-width:64ch;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(28px,4vw,42px);margin-top:14px}
+  .sec-head p{color:var(--muted);margin:16px 0 0;font-size:17px}
+
+  /* ---------- panorama / diagnostic ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px}
+  .stat .n{font-family:"Fraunces";font-size:38px;line-height:1;font-weight:500}
+  .stat .l{font-size:12.5px;color:var(--muted);margin-top:8px;letter-spacing:.02em}
+  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  .diag{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.diag{grid-template-columns:1fr}}
+  .diagcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;box-shadow:var(--shadow)}
+  .diagcard .tag{
+    display:inline-flex;align-items:center;gap:7px;font-family:"Space Mono",monospace;
+    font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin-bottom:12px;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+  .dot.warn{background:var(--amber)}
+  .dot.good{background:var(--sage)}
+  .diagcard h3{font-size:20px;margin-bottom:8px}
+  .diagcard p{margin:0;font-size:15px;color:var(--muted)}
+  .diagcard .fix{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line-strong);font-size:14.5px}
+  .diagcard .fix b{color:var(--plum)}
+
+  /* ---------- generic list card ---------- */
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow)}
+  .biobox{
+    font-family:"Space Mono",monospace;font-size:14px;line-height:1.7;
+    background:var(--paper-2);border:1px solid var(--line-strong);border-radius:12px;
+    padding:16px 18px;margin:12px 0 4px;
+  }
+  .biobox .lbl{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:8px;font-weight:700}
+
+  /* ---------- handle suggestions ---------- */
+  .handles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  @media(max-width:760px){.handles{grid-template-columns:1fr}}
+  .handle{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--card);transition:transform .18s ease, border-color .18s ease}
+  .handle:hover{transform:translateY(-2px);border-color:var(--amber)}
+  .handle .h{font-family:"Space Mono",monospace;font-weight:700;font-size:17px;color:var(--plum)}
+  .handle .h span{color:var(--amber)}
+  .handle .why{font-size:14px;color:var(--muted);margin-top:6px}
+
+  /* ---------- brand pillars ---------- */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:760px){.pillars{grid-template-columns:1fr}}
+  .pillar{border:1px solid var(--line);border-radius:16px;padding:24px 22px;background:var(--card)}
+  .pillar .num{font-family:"Space Mono",monospace;font-size:12px;color:var(--amber);font-weight:700;letter-spacing:.1em}
+  .pillar h3{font-size:21px;margin:10px 0 8px}
+  .pillar p{font-size:14.5px;color:var(--muted);margin:0}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  .miniblock{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--card)}
+  .miniblock h4{font-family:"Fraunces";font-weight:500;font-size:19px;margin:0 0 10px}
+  .miniblock ul{margin:0;padding-left:18px}
+  .miniblock li{margin:7px 0;font-size:15px;color:var(--muted)}
+  .miniblock li b{color:var(--ink);font-weight:600}
+  .keys{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+  .key{border:1px dashed var(--line-strong);border-radius:100px;padding:7px 14px;font-size:13.5px;font-style:italic;font-family:"Fraunces";color:var(--plum)}
+
+  /* ---------- exposure ladder (signature) ---------- */
+  .ladder{position:relative;margin-top:12px}
+  .rung{
+    display:grid;grid-template-columns:64px 1fr;gap:22px;align-items:start;
+    padding:22px 0;border-bottom:1px solid var(--line);
+  }
+  .rung:last-child{border-bottom:0}
+  .rung .lvl{
+    font-family:"Space Mono",monospace;font-weight:700;font-size:13px;
+    width:64px;height:64px;border-radius:14px;display:grid;place-items:center;text-align:center;line-height:1.15;
+    color:var(--ink);
+  }
+  .lvl.n0{background:var(--sage-soft)}
+  .lvl.n1{background:var(--amber-soft)}
+  .lvl.n2{background:var(--amber);color:#fff}
+  .lvl.n3{background:var(--plum);color:#fff}
+  .rung h4{font-family:"Fraunces";font-weight:500;font-size:20px;margin:2px 0 6px}
+  .rung p{margin:0;font-size:15px;color:var(--muted)}
+
+  /* ---------- 30-day plan ---------- */
+  .weeknav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+  .weekpill{
+    font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.05em;
+    border:1px solid var(--line-strong);border-radius:100px;padding:8px 15px;
+    background:transparent;cursor:pointer;color:var(--muted);font-weight:700;transition:all .18s;
+  }
+  .weekpill:hover{border-color:var(--amber);color:var(--ink)}
+  .week{margin-bottom:52px}
+  .week-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:20px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+  .week-head .wn{font-family:"Space Mono",monospace;font-weight:700;color:var(--amber);font-size:13px;letter-spacing:.1em}
+  .week-head h3{font-size:clamp(24px,3.4vw,32px)}
+  .week-head .wsub{color:var(--muted);font-size:15px;font-style:italic;font-family:"Fraunces"}
+  .days{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:760px){.days{grid-template-columns:1fr}}
+  .day{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;
+    transition:transform .16s ease, box-shadow .16s ease;
+  }
+  .day:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .day .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .day .dn{font-family:"Space Mono",monospace;font-weight:700;font-size:13px;color:var(--plum);letter-spacing:.05em}
+  .exp{
+    font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;
+    padding:4px 9px;border-radius:100px;font-weight:700;white-space:nowrap;
+  }
+  .exp.e0{background:var(--sage-soft);color:#33402f}
+  .exp.e1{background:var(--amber-soft);color:#6a4a17}
+  .exp.e2{background:var(--amber);color:#fff}
+  .exp.e3{background:var(--plum);color:#fff}
+  .exp.ep{background:var(--paper-2);color:var(--muted)}
+  .day h4{font-family:"Fraunces";font-weight:500;font-size:18px;margin:0}
+  .day p{margin:0;font-size:14px;color:var(--muted)}
+  .day .fmt{font-size:12px;color:var(--sage);font-weight:600;margin-top:2px}
+
+  .legend{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 30px}
+  .legend .li{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
+  .legend .sw{width:14px;height:14px;border-radius:5px}
+  .sw.e0{background:var(--sage-soft)}.sw.e1{background:var(--amber-soft)}.sw.e2{background:var(--amber)}.sw.e3{background:var(--plum)}.sw.ep{background:var(--paper-2);border:1px solid var(--line)}
+
+  /* ---------- closing ---------- */
+  .closing{background:var(--ink);color:#F3EDE3;border-top:0}
+  .closing .eyebrow{color:var(--amber-soft)}
+  .closing h2{color:#fff;font-size:clamp(28px,4.4vw,46px);max-width:20ch}
+  .closing h2 em{font-style:italic;color:var(--amber-soft)}
+  .closing p{color:rgba(243,237,227,.72);max-width:58ch}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .step{border:1px solid rgba(243,237,227,.18);border-radius:16px;padding:22px}
+  .step .sn{font-family:"Space Mono",monospace;color:var(--amber-soft);font-weight:700;font-size:12px;letter-spacing:.1em}
+  .step h4{font-family:"Fraunces";font-weight:500;font-size:19px;color:#fff;margin:10px 0 6px}
+  .step p{font-size:14px;color:rgba(243,237,227,.7);margin:0}
+  .support{
+    margin-top:34px;padding:22px 24px;border-radius:16px;
+    background:linear-gradient(135deg, rgba(198,136,58,.22), rgba(70,50,82,.35));
+    border:1px solid rgba(243,237,227,.18);font-size:15px;
+  }
+  .support b{color:#fff}
+
+  footer{background:var(--ink);color:rgba(243,237,227,.6);padding:40px 0;border-top:1px solid rgba(243,237,227,.12)}
+  footer .row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:13.5px}
+  footer .brand{color:#F3EDE3}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap row">
+    <div class="brand"><span class="mark"></span> Agência Ângelo</div>
+    <nav class="navlinks">
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#marca">A marca</a>
+      <a href="#metodo">Método</a>
+      <a href="#plano">Plano · 30 dias</a>
+    </nav>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <span class="halo"></span>
+  <div class="wrap">
+    <div class="kicker reveal">
+      <span class="eyebrow">Consultoria de marca pessoal</span>
+      <span class="chip">Cíntia · Instagram</span>
+      <span class="chip">Ago · Set 2026</span>
+    </div>
+    <h1 class="reveal">O tempo passa de qualquer jeito.<br><em>A pergunta é aonde você quer chegar.</em></h1>
+    <p class="lead reveal">
+      Este material transforma a conversa da nossa reunião em um caminho concreto. A ideia não é
+      vender nada agora — é <b>construir autoridade desde a graduação</b>, para que, quando o
+      diploma chegar, sua presença já exista e a sua bagagem já valha como diferencial.
+    </p>
+    <div class="meta reveal">
+      <div class="item"><div class="k">Cliente</div><div class="v">Cíntia — estudante de Psicologia (4ª fase)</div></div>
+      <div class="item"><div class="k">Entrega</div><div class="v">Análise de perfil + plano de ação de 30 dias</div></div>
+      <div class="item"><div class="k">Foco</div><div class="v">Constância antes de perfeição técnica</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- DIAGNÓSTICO -->
+<section id="diagnostico">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">01 · Onde estamos hoje</span>
+      <h2>O ponto de partida</h2>
+      <p>Perfil recém-criado e ainda em branco — o que é ótimo: dá para construir do jeito certo,
+      sem desfazer nada. Abaixo, o retrato atual e os quatro ajustes que destravam o começo.</p>
+    </div>
+
+    <div class="stats reveal">
+      <div class="stat"><div class="n">0</div><div class="l">Publicações</div></div>
+      <div class="stat"><div class="n">72</div><div class="l">Seguidores</div></div>
+      <div class="stat"><div class="n">544</div><div class="l">Seguindo</div></div>
+      <div class="stat"><div class="n">—</div><div class="l">Biografia (vazia)</div></div>
+    </div>
+
+    <div class="diag">
+      <div class="diagcard reveal">
+        <span class="tag" style="color:var(--amber)"><span class="dot warn"></span>Ajustar</span>
+        <h3>Foto de perfil</h3>
+        <p>A foto atual é de um evento, com o rosto distante. No feed ela vira um círculo pequeno —
+        e a pessoa precisa reconhecer você em segundos.</p>
+        <div class="fix"><b>O que fazer:</b> uma foto mais próxima do rosto, boa luz, fundo neutro.
+        Natural, sem produção — do jeitinho que você é.</div>
+      </div>
+
+      <div class="diagcard reveal">
+        <span class="tag" style="color:var(--amber)"><span class="dot warn"></span>Ajustar</span>
+        <h3>Nome de usuário</h3>
+        <p>“@cintia_swidzikiewicz” é difícil de falar e de digitar — você mesma percebeu isso na
+        reunião. Isso atrapalha na hora de indicar seu perfil para alguém.</p>
+        <div class="fix"><b>O que fazer:</b> adotar um @ mais fácil agora, ainda como estudante, e
+        migrar para o nome oficial + CRP depois de formada. As sugestões estão na seção abaixo.</div>
+      </div>
+
+      <div class="diagcard reveal">
+        <span class="tag" style="color:var(--amber)"><span class="dot warn"></span>Preencher</span>
+        <h3>Biografia</h3>
+        <p>Está vazia. É o primeiro texto que alguém lê — precisa dizer <em>quem você é</em> e
+        <em>por que vale a pena te acompanhar</em> em uma frase.</p>
+        <div class="fix"><b>O que fazer:</b> usar um dos textos de bio prontos na próxima seção,
+        deixando claro que você é estudante (importante para as normas do conselho).</div>
+      </div>
+
+      <div class="diagcard reveal">
+        <span class="tag" style="color:var(--sage)"><span class="dot good"></span>A favor</span>
+        <h3>Página em branco</h3>
+        <p>Zero publicações não é um problema — é liberdade. Não há histórico para corrigir nem
+        contradição de posicionamento. Começamos a narrativa do capítulo um.</p>
+        <div class="fix"><b>Vantagem:</b> cada post entra já dentro da estratégia, contando uma
+        história com início, meio e fim.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AJUSTES: BIO + @ -->
+<section id="ajustes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">02 · Identidade do perfil</span>
+      <h2>Bio e nome de usuário</h2>
+      <p>Textos prontos para copiar e sugestões de @ mais fáceis de comunicar. Escolha o que soar
+      mais como você — a gente ajusta depois.</p>
+    </div>
+
+    <div class="panel reveal" style="margin-bottom:26px">
+      <span class="eyebrow sage">Sugestões de biografia</span>
+      <div class="biobox">
+        <span class="lbl">Opção A · direta</span>
+        🌿 Estudante de Psicologia<br>
+        20+ anos em gestão de pessoas → hoje, o cuidado com gente<br>
+        Recomeçar também é coragem. Acompanhe a jornada 👇
+      </div>
+      <div class="biobox">
+        <span class="lbl">Opção B · convite</span>
+        Da gestão de pessoas à Psicologia — em formação 🎓<br>
+        Compartilho estudos, reflexões e a coragem de ressignificar a carreira<br>
+        📍 Palhoça/SC · descendente de poloneses
+      </div>
+      <p class="muted" style="font-size:13.5px;margin:14px 0 0">
+        Enquanto estudante, a bio deixa claro “estudante / em formação” e evita palavras que sugiram
+        atendimento como psicóloga. Quando você se formar, migramos para nome completo + CRP,
+        conforme o Conselho — sem perder a conta nem os conteúdos.
+      </p>
+    </div>
+
+    <div class="panel reveal">
+      <span class="eyebrow sage">Opções de @ (verificar disponibilidade)</span>
+      <p class="muted" style="font-size:14.5px;margin:6px 0 4px">
+        Dois caminhos: um mais “temático” (tira o foco do sobrenome, como você pediu) e um que
+        mantém seu nome com um qualificador simples.
+      </p>
+      <div class="handles">
+        <div class="handle"><div class="h">@<span>otempocertoexiste</span></div><div class="why">Nasce da sua própria frase. Marcável, fácil de falar, sem depender do nome.</div></div>
+        <div class="handle"><div class="h">@<span>caminhosdacintia</span></div><div class="why">Ideia de jornada e transição — combina com o conteúdo de recomeço.</div></div>
+        <div class="handle"><div class="h">@<span>cintia.emtransicao</span></div><div class="why">Diz o diferencial em duas palavras: quem muda de carreira se identifica na hora.</div></div>
+        <div class="handle"><div class="h">@<span>cintia.emformacao</span></div><div class="why">Mantém o nome e deixa explícito que você está estudando — seguro e claro.</div></div>
+        <div class="handle"><div class="h">@<span>recomecarcom.cintia</span></div><div class="why">Verbo de ação + nome. Bom para atrair quem pensa em virar a chave.</div></div>
+        <div class="handle"><div class="h">@<span>cintia.ressignifica</span></div><div class="why">Sua palavra-chave. Vira quase um convite ao público que você quer alcançar.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- A MARCA -->
+<section id="marca">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">03 · Fundação</span>
+      <h2>A marca Cíntia</h2>
+      <p>Tudo o que definimos no mapa mental, organizado. Estes são os três pilares que sustentam
+      cada conteúdo — quando estiver em dúvida sobre o que postar, volte aqui.</p>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="num">PILAR 01</div>
+        <h3>Estudante de Psicologia</h3>
+        <p>Sua condição atual, e sua maior força agora. Mostrar a rotina, as aulas e as notas altas
+        (9–10) constrói credibilidade antes da formatura.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="num">PILAR 02</div>
+        <h3>Gestão de pessoas</h3>
+        <p>Quase 12 anos no varejo farmacêutico e 10 em projetos sociais. É a ponte entre o que você
+        foi e o que está se tornando — o olhar para o humano.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="num">PILAR 03</div>
+        <h3>Cuidado e bem-estar</h3>
+        <p>Saúde mental, cuidado com as pessoas, comportamento humano. O território onde suas
+        reflexões vão morar — o assunto que te move.</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="miniblock reveal">
+        <h4>O que “vende” a Cíntia agora</h4>
+        <ul>
+          <li><b>Ativos intangíveis:</b> credibilidade, dedicação e esforço nos estudos.</li>
+          <li><b>Reflexões e experiências de vida</b> — sua bagagem já é conteúdo.</li>
+          <li><b>Rotina de estudante</b> mostrada com constância ao longo do tempo.</li>
+          <li>Nada de serviços por enquanto. O foco é construir a imagem que sustenta o futuro.</li>
+        </ul>
+      </div>
+      <div class="miniblock reveal">
+        <h4>Para quem é</h4>
+        <ul>
+          <li>Pessoas que se <b>identificam com a sua história</b> — provavelmente da sua faixa etária.</li>
+          <li>Quem quer <b>ressignificar a carreira</b> e recomeçar profissionalmente.</li>
+          <li>Mais mulheres, num primeiro momento — é o movimento natural do algoritmo.</li>
+          <li>Uma “bolha” pouco atendida: quem já se consolidou e resolveu mudar de rumo.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="miniblock reveal" style="margin-top:16px">
+      <h4>Seu diferencial &amp; suas palavras-chave</h4>
+      <p class="muted" style="font-size:15px;margin:0 0 14px">
+        Poucas pessoas criam conteúdo sobre <b style="color:var(--ink)">mudar de área depois de
+        consolidada em outra</b>. Mostrar os desafios e os benefícios dessa transição é o que te
+        torna única. Ganchos para transformar em conteúdo:
+      </p>
+      <div class="keys">
+        <span class="key">“O tempo passa de qualquer jeito”</span>
+        <span class="key">“Nunca é tarde”</span>
+        <span class="key">O tempo certo existe</span>
+        <span class="key">Onde estou × onde quero chegar</span>
+        <span class="key">Ressignificar a carreira</span>
+        <span class="key">Curiosidade: raízes polonesas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section id="metodo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">04 · Como vamos fazer</span>
+      <h2>Storytelling e conteúdo natural</h2>
+      <p>Duas decisões de método que valem para os 30 dias — e para tudo o que vier depois.</p>
+    </div>
+
+    <div class="grid2" style="margin-top:0;margin-bottom:40px">
+      <div class="miniblock reveal">
+        <h4>Contar histórias</h4>
+        <p class="muted" style="font-size:15px;margin:0">
+          Toda reflexão pode virar narrativa com início, meio e fim: “estava estudando e me lembrei
+          de uma situação na empresa…”. As pessoas se identificam com a história, não com a teoria.
+          E seu perfil vai se atualizando conforme você avança de fase — a jornada acontece à vista de todos.
+        </p>
+      </div>
+      <div class="miniblock reveal">
+        <h4>Sem perfeccionismo</h4>
+        <p class="muted" style="font-size:15px;margin:0">
+          O que está em alta é o conteúdo natural: sem edição, sem corte, sem maquiagem obrigatória.
+          Importa mais <b style="color:var(--ink)">o que você diz</b> do que a produção. Isso joga a
+          favor de quem está começando — o trabalho diminui e a conexão aumenta.
+        </p>
+      </div>
+    </div>
+
+    <div class="sec-head reveal" style="margin-bottom:20px">
+      <span class="eyebrow sage">A escada da exposição</span>
+      <h2 style="font-size:clamp(24px,3.2vw,34px)">Quebrando a barreira do vídeo, um degrau por vez</h2>
+      <p>Você comentou que tem receio de aparecer — e isso está totalmente contemplado. O plano começa
+      onde é confortável e sobe devagar. Ninguém precisa gravar o rosto no primeiro dia.</p>
+    </div>
+
+    <div class="panel reveal">
+      <div class="ladder">
+        <div class="rung">
+          <div class="lvl n0">NÍVEL<br>0</div>
+          <div><h4>Sem aparecer</h4><p>Texto, foto e bastidores (mesa de estudo, livro, café). Carrosséis
+          e stories escritos. É onde a gente começa — zero pressão.</p></div>
+        </div>
+        <div class="rung">
+          <div class="lvl n1">NÍVEL<br>1</div>
+          <div><h4>A sua voz</h4><p>Áudio sobre uma imagem, ou um Reels com narração e imagens da rotina —
+          sem mostrar o rosto. Você já se comunica, ainda protegida.</p></div>
+        </div>
+        <div class="rung">
+          <div class="lvl n2">NÍVEL<br>2</div>
+          <div><h4>Rosto, aos poucos</h4><p>Stories curtos de 5–10 segundos, natural. Um “oi”, um recado
+          rápido. Pequenas doses que vão virando hábito.</p></div>
+        </div>
+        <div class="rung">
+          <div class="lvl n3">NÍVEL<br>3</div>
+          <div><h4>Vídeo com você</h4><p>Reels apoiando o celular e falando para a câmera, como se fosse
+          para uma pessoa. Sem edição. Quando chegar aqui, já vai parecer natural.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANO 30 DIAS -->
+<section id="plano">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">05 · Execução</span>
+      <h2>Plano de ação — 30 dias</h2>
+      <p>Uma tarefa pequena por dia. Os dois primeiros são só de preparação, sem conteúdo. O vídeo com
+      rosto só aparece na terceira semana — de propósito. O importante é movimentar, não impressionar.</p>
+    </div>
+
+    <div class="legend reveal">
+      <div class="li"><span class="sw ep"></span> Preparação / bastidor</div>
+      <div class="li"><span class="sw e0"></span> Nível 0 · sem aparecer</div>
+      <div class="li"><span class="sw e1"></span> Nível 1 · sua voz</div>
+      <div class="li"><span class="sw e2"></span> Nível 2 · rosto, aos poucos</div>
+      <div class="li"><span class="sw e3"></span> Nível 3 · vídeo com você</div>
+    </div>
+
+    <!-- SEMANA 1 -->
+    <div class="week reveal">
+      <div class="week-head">
+        <span class="wn">SEMANA 01</span>
+        <h3>Preparar o terreno</h3>
+        <span class="wsub">montar a base, sem se expor</span>
+      </div>
+      <div class="days">
+        <div class="day"><div class="top"><span class="dn">DIA 01</span><span class="exp ep">Preparação</span></div><h4>Trocar a foto de perfil</h4><p>Uma imagem próxima do rosto, luz boa, fundo neutro. Definir também o nome de exibição.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 02</span><span class="exp ep">Preparação</span></div><h4>Escrever a bio e nomear destaques</h4><p>Colar uma das bios prontas. Criar os destaques vazios: “Sobre mim”, “Estudos”, “Transição”.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 03</span><span class="exp e0">Nível 0</span></div><h4>Post de apresentação</h4><p class="fmt">Carrossel</p><p>“Prazer, eu sou a Cíntia.” Conte em 4–5 telas a virada da administração para a psicologia.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 04</span><span class="exp e0">Nível 0</span></div><h4>Bastidor de estudo</h4><p class="fmt">Story</p><p>Foto da mesa, livro ou caderno com um texto por cima. Caixinha: “de onde você está lendo isso?”.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 05</span><span class="exp ep">Bastidor</span></div><h4>Mapear referências</h4><p>Seguir e salvar 5 perfis que contam histórias bem (transição de carreira, psicologia). Anotar o que gosta.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 06</span><span class="exp e0">Nível 0</span></div><h4>“O tempo passa de qualquer jeito”</h4><p class="fmt">Carrossel</p><p>Sua própria ideia virando reflexão: aonde você está × aonde quer chegar.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 07</span><span class="exp ep">Revisão</span></div><h4>Domingo leve</h4><p>Responder comentários e DMs, reler a semana, deixar os próximos posts pré-pensados.</p></div>
+      </div>
+    </div>
+
+    <!-- SEMANA 2 -->
+    <div class="week reveal">
+      <div class="week-head">
+        <span class="wn">SEMANA 02</span>
+        <h3>Encontrar a voz</h3>
+        <span class="wsub">áudio entra em cena — rosto ainda não</span>
+      </div>
+      <div class="days">
+        <div class="day"><div class="top"><span class="dn">DIA 08</span><span class="exp e1">Nível 1</span></div><h4>Primeiro áudio</h4><p class="fmt">Story</p><p>Grave a voz sobre uma foto, comentando algo do dia de estudo. Primeira vez usando a voz, sem aparecer.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 09</span><span class="exp e0">Nível 0</span></div><h4>“Da gestão para a psicologia”</h4><p class="fmt">Carrossel</p><p>A história da bagagem: por que cuidar de gente sempre foi o seu fio condutor.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 10</span><span class="exp e0">Nível 0</span></div><h4>Enquete de conexão</h4><p class="fmt">Story</p><p>“Você já pensou em mudar de carreira?” Sim / Ainda tenho medo. Puro engajamento.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 11</span><span class="exp e1">Nível 1</span></div><h4>Rotina em movimento</h4><p class="fmt">Reels sem rosto</p><p>Imagens das mãos, do caderno, do café, com texto na tela e música. Legenda com uma reflexão.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 12</span><span class="exp e0">Nível 0</span></div><h4>Reflexão da semana</h4><p class="fmt">Post</p><p>“O que aprendi nesta semana que mudou como eu penso.” Uma ideia da aula, contada como história.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 13</span><span class="exp ep">Interação</span></div><h4>Conversar de volta</h4><p class="fmt">Story</p><p>Repostar reações, responder quem interagiu, agradecer. Comunidade se constrói respondendo.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 14</span><span class="exp ep">Revisão</span></div><h4>Duas semanas no ar</h4><p>Comemore em um story de bastidor. Veja quais posts tiveram mais salvamentos e alcance.</p></div>
+      </div>
+    </div>
+
+    <!-- SEMANA 3 -->
+    <div class="week reveal">
+      <div class="week-head">
+        <span class="wn">SEMANA 03</span>
+        <h3>Aparecer aos poucos</h3>
+        <span class="wsub">o rosto entra em doses pequenas</span>
+      </div>
+      <div class="days">
+        <div class="day"><div class="top"><span class="dn">DIA 15</span><span class="exp e2">Nível 2</span></div><h4>Seu primeiro “oi”</h4><p class="fmt">Story</p><p>5 segundos, natural, sem produção. Só “oi, bora estudar comigo?”. O degrau mais importante.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 16</span><span class="exp e0">Nível 0</span></div><h4>Como tiro notas 9 e 10</h4><p class="fmt">Carrossel</p><p>Sua rotina e organização de estudos. Conteúdo útil que também mostra dedicação.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 17</span><span class="exp e2">Nível 2</span></div><h4>“3 coisas sobre recomeçar”</h4><p class="fmt">Story em sequência</p><p>Voz + rosto, bem curtinho, um card por vez. Fala do que ninguém conta sobre virar a chave.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 18</span><span class="exp e0">Nível 0</span></div><h4>Curiosidade polonesa</h4><p class="fmt">Post</p><p>Suas raízes como gancho de identificação e humanização. Leve e pessoal.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 19</span><span class="exp e3">Nível 3</span></div><h4>Primeiro Reels com você</h4><p class="fmt">Reels · até 20s</p><p>Celular apoiado, você falando uma reflexão como se fosse para uma pessoa. Sem edição.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 20</span><span class="exp e1">Nível 1</span></div><h4>Caixinha de perguntas</h4><p class="fmt">Story</p><p>“Me pergunte sobre voltar a estudar depois dos 40 / mudar de carreira.” Deixa o público guiar.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 21</span><span class="exp e2">Nível 2</span></div><h4>Responder a caixinha</h4><p class="fmt">Story</p><p>Voz e rosto, já mais solta, respondendo as melhores perguntas. Vira conteúdo e vira vínculo.</p></div>
+      </div>
+    </div>
+
+    <!-- SEMANA 4 -->
+    <div class="week reveal">
+      <div class="week-head">
+        <span class="wn">SEMANA 04</span>
+        <h3>Firmar o hábito</h3>
+        <span class="wsub">consolidar e olhar para a frente</span>
+      </div>
+      <div class="days">
+        <div class="day"><div class="top"><span class="dn">DIA 22</span><span class="exp e3">Nível 3</span></div><h4>História do varejo</h4><p class="fmt">Reels</p><p>Um caso da época de gestão de pessoas que conecta com saúde mental hoje. Storytelling puro.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 23</span><span class="exp e0">Nível 0</span></div><h4>Linha do tempo</h4><p class="fmt">Carrossel</p><p>Onde eu estava · onde estou · onde quero chegar. A ideia que você trouxe na reunião.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 24</span><span class="exp e2">Nível 2</span></div><h4>Bastidor de prova</h4><p class="fmt">Story</p><p>Como você se organiza para uma entrega ou avaliação. Mostra o processo, não só o resultado.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 25</span><span class="exp e0">Nível 0</span></div><h4>Cuidado e saúde mental</h4><p class="fmt">Post</p><p>Uma reflexão dentro do seu pilar central. Por que olhar para o humano muda tudo.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 26</span><span class="exp e3">Nível 3</span></div><h4>“Nunca é tarde”</h4><p class="fmt">Reels âncora</p><p>Sua mensagem-símbolo para quem quer recomeçar. O conteúdo que resume a sua marca.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 27</span><span class="exp ep">Interação</span></div><h4>Cuidar da comunidade</h4><p class="fmt">Story</p><p>Responder DMs e comentários, agradecer novos seguidores nominalmente quando der.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 28</span><span class="exp e2">Nível 2</span></div><h4>Recap dos 30 dias</h4><p class="fmt">Post + Story</p><p>“O que mudou em mim nestes 30 dias.” Meta-história: sua própria transformação à vista.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 29</span><span class="exp ep">Revisão</span></div><h4>Planejar o próximo mês</h4><p>Olhar métricas simples (alcance, salvamentos, seguidores) e escolher os temas que mais ressoaram.</p></div>
+        <div class="day"><div class="top"><span class="dn">DIA 30</span><span class="exp e2">Nível 2</span></div><h4>Celebrar e convidar</h4><p class="fmt">Story</p><p>Agradecer e convidar quem chegou a seguir a jornada. Fim de um capítulo, começo do próximo.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing" id="proximos">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:8px">
+      <span class="eyebrow">06 · O princípio que sustenta tudo</span>
+      <h2>Comece do jeito que dá. <em>Depois a gente melhora o que já existe.</em></h2>
+      <p>Este é o seu primeiro plano de ação — ele foi feito para ser sustentável, não perfeito. Movimentar
+      vale mais do que acertar. A cada semana a barreira do vídeo cai um pouco, e o hábito se firma.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal"><div class="sn">PASSO 01</div><h4>Aceite meu seguidor</h4><p>Assim consigo fazer a análise detalhada de dentro do perfil e refinar o que for preciso.</p></div>
+      <div class="step reveal"><div class="sn">PASSO 02</div><h4>Ajuste a base</h4><p>Foto, bio e @ nos dois primeiros dias. Sem isso, o conteúdo chega num perfil ainda mudo.</p></div>
+      <div class="step reveal"><div class="sn">PASSO 03</div><h4>Siga o calendário</h4><p>Um dia de cada vez. Se travar em algum, pula para o próximo — constância vence intensidade.</p></div>
+    </div>
+
+    <div class="support reveal">
+      <b>Estou do seu lado nisso.</b> Qualquer dúvida durante a execução — como gravar, o que escrever,
+      um post que não fluiu — me chama no WhatsApp que a gente resolve junto. Já estou ansioso para
+      acompanhar os seus conteúdos.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <div class="brand"><span class="mark" style="display:inline-block;vertical-align:middle;margin-right:8px"></span>Agência Ângelo · Consultoria de marca pessoal</div>
+    <div>Análise de perfil + plano de 30 dias · Cíntia · 2026</div>
+  </div>
+</footer>
+
+<script>
+  // scroll reveal
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target);} });
+  },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
